@@ -1,25 +1,21 @@
-# Catatan Artisan
+<div align="center">
 
-Blog storytelling tugas Personal Development, dibuat dengan React + Vite.
+# Membangun Aplikasi Pertama di Laravel
 
-## Yang perlu kamu ganti
+*Blog storytelling tugas Pengembangan Diri*
 
-1. `src/content.js`: `profile.nama` dan seluruh isi cerita.
-   Ceritanya adalah draf; sesuaikan dengan pengalaman belajar Laravel-mu yang sebenarnya.
-2. `index.html`: judul tab browser kalau judul artikel kamu ubah.
+[![Baca Blog](https://img.shields.io/badge/BACA_BLOGNYA-b3361a?style=for-the-badge)](https://szukod.github.io/tugas-pengembangan-diri-blog/)
 
-## Jalankan di komputer
+https://szukod.github.io/tugas-pengembangan-diri-blog/
 
-```bash
-npm install
-npm run dev
-```
+</div>
 
-## Deploy ke GitHub Pages
+---
 
-1. Buat repository baru di GitHub, lalu push seluruh isi folder ini ke branch `main`.
-2. Di GitHub: Settings -> Pages -> Build and deployment -> Source: **GitHub Actions**.
-3. Setiap push ke `main` otomatis membangun dan menerbitkan situs.
-   Alamatnya: `https://USERNAME.github.io/NAMA-REPO/`
+| | |
+|---|---|
+| **Nama** | M Dafa Dwi Saputra |
+| **NIM** | `24552011320` |
+| **Kampus** | Universitas Teknologi Bandung (UTB) |
 
-Konfigurasi `base: './'` di `vite.config.js` sudah membuat situs jalan di alamat repo mana pun.
+Dibuat dengan React + Vite, di-*deploy* lewat GitHub Pages.
